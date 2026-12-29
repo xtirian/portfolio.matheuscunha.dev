@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none" role="img" aria-labelledby="title">
+<title id="title">Orokin panel corner ornament</title>
+<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F3D99A"/><stop offset="1" stop-color="#92713A"/></linearGradient></defs>
+<g stroke="url(#gold)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 152V34Q8 8 34 8H152" stroke-width="1.5"/>
+  <path d="M20 140V39Q20 20 39 20H140" stroke-width=".8" opacity=".75"/>
+  <path d="M8 55 29 55 29 29 55 29" stroke-width="1.2"/>
+  <path d="M8 74 C27 69 36 57 40 40 C57 36 69 27 74 8" stroke-width="1.2"/>
+  <path d="M29 55 40 40 55 29 M20 84 38 66 66 38" stroke-width=".8"/>
+  <path d="M8 102 22 88 36 102 22 116Z" stroke-width=".8"/>
+  <circle cx="22" cy="22" r="3" fill="#C9A45C" stroke="none"/>
+</g>
+</svg>

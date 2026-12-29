@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 48" role="img" aria-labelledby="title">
+<title id="title">Orokin ornamental divider</title>
+<defs><linearGradient id="gold" x1="0" x2="1"><stop stop-color="#92713A" stop-opacity=".15"/><stop offset=".5" stop-color="#C9A45C"/><stop offset="1" stop-color="#92713A" stop-opacity=".15"/></linearGradient></defs>
+<g fill="none" stroke="url(#gold)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 24H270 M370 24H632"/>
+  <path d="M270 24 C285 24 288 9 302 9 C315 9 315 39 320 39 C325 39 325 9 338 9 C352 9 355 24 370 24"/>
+  <path d="M286 24 302 16 320 24 338 16 354 24"/>
+  <path d="M18 18 28 24 18 30 M622 18 612 24 622 30"/>
+  <path d="M44 24h38 M558 24h38" opacity=".65"/>
+</g>
+<path d="M320 17 327 24 320 31 313 24Z" fill="#C9A45C"/>
+<circle cx="320" cy="24" r="2.2" fill="#55B8D9"/>
+</svg>
