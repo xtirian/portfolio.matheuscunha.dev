@@ -11,4 +11,5 @@ Portfólio estático em HTML5, CSS3 e JavaScript Vanilla (sem frameworks), com s
 
 ## Configuração pendente
 - Definir `identity.email` em `js/data.js` quando o e-mail profissional estiver ativo.
-- Substituir os cartões ilustrativos de `shots` por capturas reais em `assets/images/` conforme disponibilidade.
+- Definir `cvUrl` em `js/data.js` com o endereço do currículo em PDF; o botão informa de forma transparente que o arquivo ainda não está disponível.
+- Substituir os mockups conceituais dos projetos por capturas reais em `assets/images/` quando estiverem disponíveis.

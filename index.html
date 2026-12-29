@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <meta name="description" content="Portfólio de Matheus Fernandes Cunha, Software Engineer e Full Stack Developer especializado em arquitetura web e modernização de sistemas.">
+  <meta property="og:title" content="Matheus Fernandes Cunha — Software Engineer">
+  <meta property="og:description" content="Full Stack Development, Software Architecture e Database Engineering.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://portfolio.matheuscunha.dev">
+  <title>Matheus Fernandes Cunha — Software Engineer</title>
+  <link rel="icon" href="assets/icons/orokin-seal.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Ir para o conteúdo</a>
+  <div class="page-grain" aria-hidden="true"></div>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#home" aria-label="Matheus Cunha - início">
+      <img src="assets/icons/orokin-seal.svg" alt="" width="42" height="42">
+      <span class="brand-copy"><strong>MFC</strong><small>SOFTWARE ENGINEER</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+      <span></span><span></span>
+      <span class="sr-only" data-i18n="menu.open">Abrir menu</span>
+    </button>
+    <nav class="nav" id="primary-navigation" aria-label="Navegação principal">
+      <a href="#home" data-i18n="nav.home">HOME</a>
+      <a href="#about" data-i18n="nav.about">ABOUT</a>
+      <a href="#expertise" data-i18n="nav.expertise">EXPERTISE</a>
+      <a href="#projects" data-i18n="nav.projects">PROJECTS</a>
+      <a href="#experience" data-i18n="nav.experience">EXPERIENCE</a>
+      <a href="#education" data-i18n="nav.education">EDUCATION</a>
+      <a href="#contact" data-i18n="nav.contact">CONTACT</a>
+    </nav>
+    <div class="language-switch" aria-label="Selecionar idioma">
+      <button type="button" data-lang="pt-BR" class="active" aria-pressed="true">PT</button>
+      <span>/</span>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span></span><b data-i18n="hero.profile">PROFILE / 001</b></p>
+        <h1 id="hero-title"><span>MATHEUS</span><span>FERNANDES CUNHA</span></h1>
+        <p class="hero-role">SOFTWARE ENGINEER <i></i> FULL STACK DEVELOPER</p>
+        <blockquote data-i18n="hero.quote">“Transformando problemas complexos em soluções digitais bem estruturadas.”</blockquote>
+        <p class="hero-description" data-i18n="hero.description"></p>
+        <div class="hero-actions">
+          <button class="button button-primary" id="download-cv" type="button">
+            <span data-i18n="hero.download">DOWNLOAD CV</span><span aria-hidden="true">↓</span>
+          </button>
+          <a class="button button-secondary" href="#projects"><span data-i18n="hero.projects">EXPLORE PROJECTS</span><span aria-hidden="true">↘</span></a>
+        </div>
+      </div>
+      <div class="hero-architecture reveal" aria-label="Representação visual abstrata de uma arquitetura tecnológica">
+        <div class="arch-orbit orbit-one"></div>
+        <div class="arch-orbit orbit-two"></div>
+        <div class="arch-column column-left"></div>
+        <div class="arch-column column-right"></div>
+        <div class="arch-frame"></div>
+        <div class="void-core">
+          <span class="core-ring"></span>
+          <span class="core-light"></span>
+        </div>
+        <div class="system-panel">
+          <p>SYSTEM STATUS <strong>ONLINE</strong></p>
+          <p>FIELD <strong>SOFTWARE ENGINEERING</strong></p>
+          <p>LOCATION <strong>BRAZIL</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="section-heading reveal">
+        <p class="section-index">PROFILE / 002</p>
+        <h2 id="about-title" data-i18n="about.title">Engineering solutions.<br>Building possibilities.</h2>
+      </div>
+      <div class="about-layout">
+        <div class="about-body reveal">
+          <p data-i18n="about.p1"></p>
+          <p data-i18n="about.p2"></p>
+        </div>
+        <div class="pillars" id="pillars"></div>
+      </div>
+    </section>
+
+    <section class="section expertise" id="expertise" aria-labelledby="expertise-title">
+      <div class="section-heading reveal">
+        <p class="section-index">CAPABILITIES / 003</p>
+        <h2 id="expertise-title" data-i18n="expertise.title">Technical expertise</h2>
+      </div>
+      <div class="expertise-grid" id="expertise-grid"></div>
+    </section>
+
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading section-heading-row reveal">
+        <div>
+          <p class="section-index">SELECTED WORK / 004</p>
+          <h2 id="projects-title" data-i18n="projects.title">Selected projects</h2>
+        </div>
+        <div class="project-count"><span>04</span><small data-i18n="projects.featured">CASE STUDIES</small></div>
+      </div>
+      <div class="projects-list" id="projects-list"></div>
+    </section>
+
+    <section class="section experience" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading reveal">
+        <p class="section-index">CAREER / 005</p>
+        <h2 id="experience-title" data-i18n="experience.title">Professional experience</h2>
+      </div>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <section class="section credentials" id="education" aria-labelledby="education-title">
+      <div class="credentials-layout">
+        <div>
+          <div class="section-heading reveal">
+            <p class="section-index">ACADEMIA / 006</p>
+            <h2 id="education-title" data-i18n="education.title">Education</h2>
+          </div>
+          <div class="education-list" id="education-list"></div>
+        </div>
+        <div>
+          <div class="section-heading reveal">
+            <p class="section-index">RECOGNITION / 007</p>
+            <h2 data-i18n="certifications.title">Certifications & achievements</h2>
+          </div>
+          <div class="certifications-list" id="certifications-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-inner reveal">
+        <p class="section-index">CONTACT / 008</p>
+        <h2 id="contact-title" data-i18n="contact.title">Let’s build something meaningful.</h2>
+        <p data-i18n="contact.description"></p>
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/mf-cunha" target="_blank" rel="noreferrer">LINKEDIN <span>↗</span></a>
+          <a href="https://github.com/xtirian" target="_blank" rel="noreferrer">GITHUB <span>↗</span></a>
+          <button type="button" id="contact-cv">DOWNLOAD CV <span>↓</span></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> MATHEUS FERNANDES CUNHA</p>
+    <p data-i18n="footer.message">Thank you for taking the time to explore my work.</p>
+  </footer>
+
+  <dialog class="project-modal" id="project-modal" aria-labelledby="modal-title">
+    <button class="modal-close" type="button" aria-label="Fechar">×</button>
+    <div id="modal-content"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
