@@ -61,7 +61,7 @@
   function renderEducation() {
     document.querySelector("#education-list").innerHTML = data.education.map(item => `
       <article class="education-card reveal">
-        <span class="education-mark">A</span>
+        <span class="education-mark">${item.year || "A"}</span>
         <div><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.institution)}</p></div>
         <span class="status">${escapeHtml(item.status[langKey()])}</span>
       </article>`).join("");
@@ -80,27 +80,6 @@
       </article>`).join("");
   }
 
-  function showToast(message) {
-    const toast = document.querySelector("#toast");
-    toast.textContent = message;
-    toast.classList.add("show");
-    window.clearTimeout(showToast.timer);
-    showToast.timer = window.setTimeout(() => toast.classList.remove("show"), 3500);
-  }
-
-  function handleCV() {
-    if (data.cvUrl) {
-      const link = document.createElement("a");
-      link.href = data.cvUrl;
-      link.download = "";
-      document.body.appendChild(link);
-      link.click();
-      link.remove();
-    } else {
-      showToast(t("cv.pending"));
-    }
-  }
-
   function setLanguage(lang) {
     currentLang = lang;
     document.querySelectorAll("[data-lang]").forEach(button => {
@@ -117,7 +96,42 @@
     window.ProjectUI.setLanguage(lang);
   }
 
+  function initIntro() {
+    const intro = document.querySelector("#intro");
+    const skip = document.querySelector("#intro-skip");
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      intro.remove();
+      return;
+    }
+
+    intro.hidden = false;
+    document.body.classList.add("intro-active");
+    window.requestAnimationFrame(() => intro.classList.add("is-running"));
+    let closed = false;
+    let timer;
+    const handleKeydown = event => {
+      if (event.key === "Escape" && !intro.hidden) closeIntro();
+    };
+
+    function closeIntro() {
+      if (closed) return;
+      closed = true;
+      window.clearTimeout(timer);
+      document.removeEventListener("keydown", handleKeydown);
+      intro.classList.add("is-exiting");
+      window.setTimeout(() => {
+        intro.remove();
+        document.body.classList.remove("intro-active");
+      }, 700);
+    }
+
+    skip.addEventListener("click", closeIntro);
+    document.addEventListener("keydown", handleKeydown);
+    timer = window.setTimeout(closeIntro, 3800);
+  }
+
   function init() {
+    initIntro();
     renderStatic();
     renderPillars();
     renderExpertise();
@@ -127,8 +141,6 @@
     document.querySelectorAll("[data-lang]").forEach(button => {
       button.addEventListener("click", () => setLanguage(button.dataset.lang));
     });
-    document.querySelector("#download-cv").addEventListener("click", handleCV);
-    document.querySelector("#contact-cv").addEventListener("click", handleCV);
     document.querySelector("#year").textContent = new Date().getFullYear();
     window.Navigation.init();
     window.ProjectUI.init();

@@ -14,6 +14,7 @@ window.ProjectUI = (() => {
       const copy = project[lang];
       return `<article class="project-card ${project.featured ? "project-featured" : ""} reveal" data-project="${project.id}">
         <button type="button" class="project-visual" aria-label="${escapeHtml(t("project.details"))}: ${escapeHtml(project.name)}">
+          <img class="project-frame" src="assets/icons/orokin-frame.svg?v=3" alt="" aria-hidden="true">
           <span class="project-mock mock-${project.mockup}">
             <span class="mock-window"><i></i><i></i><i></i></span>
             <span class="mock-header"></span>

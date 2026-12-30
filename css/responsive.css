@@ -31,7 +31,7 @@
 }
 @media(max-width:560px){
   .hero{min-height:700px;padding-top:100px}.hero h1{font-size:16vw}.hero h1 span:last-child{font-size:.72em}
-  .hero-role{font-size:.58rem}.hero blockquote{font-size:1.15rem;max-width:330px}.hero-description{max-width:340px;font-size:.86rem}
+  .hero-role{font-size:.66rem}.hero blockquote{font-size:1.2rem;max-width:330px}.hero-description{max-width:340px;font-size:.94rem}
   .hero-actions{flex-direction:column;max-width:280px}.button{width:100%}
   .hero-architecture{width:300px;right:-180px;top:65%;opacity:.36}
   .section-heading-row{align-items:flex-start}.project-count{display:none}
@@ -45,7 +45,9 @@
   .contact-links{flex-direction:column;align-items:stretch}.contact-links a,.contact-links button{justify-content:space-between}
   footer{flex-direction:column;align-items:flex-start;justify-content:center;gap:4px}
   .project-modal{width:calc(100vw - 20px);padding:38px 18px 20px}.modal-grid{grid-template-columns:1fr}.modal-grid section.modal-wide{grid-column:auto}.modal-links{flex-direction:column}
-  .toast{left:12px;right:12px}
+  .intro-terminal{min-height:320px;padding:34px 24px 56px}
+  .intro-head{gap:10px}.intro-head img{width:38px;height:38px}.intro-head p{font-size:.69rem}.intro-head span{font-size:.58rem}
+  .intro-console{font-size:.72rem}.intro-skip{right:28px;bottom:20px;font-size:.66rem}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}

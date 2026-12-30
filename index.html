@@ -10,19 +10,37 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://portfolio.matheuscunha.dev">
   <title>Matheus Fernandes Cunha — Software Engineer</title>
-  <link rel="icon" href="assets/icons/orokin-seal.svg?v=2" type="image/svg+xml">
-  <link rel="stylesheet" href="css/global.css?v=2">
-  <link rel="stylesheet" href="css/components.css?v=2">
-  <link rel="stylesheet" href="css/animations.css?v=2">
-  <link rel="stylesheet" href="css/responsive.css?v=2">
+  <link rel="icon" href="assets/icons/orokin-seal.svg?v=3" type="image/svg+xml">
+  <link rel="stylesheet" href="css/global.css?v=3">
+  <link rel="stylesheet" href="css/components.css?v=3">
+  <link rel="stylesheet" href="css/animations.css?v=3">
+  <link rel="stylesheet" href="css/responsive.css?v=3">
 </head>
 <body>
   <a class="skip-link" href="#main">Ir para o conteúdo</a>
   <div class="page-grain" aria-hidden="true"></div>
+  <div class="intro-overlay" id="intro" hidden>
+    <div class="intro-terminal" role="region" aria-label="Abertura do portfólio">
+      <img class="intro-frame" src="assets/icons/orokin-frame.svg?v=3" alt="" aria-hidden="true">
+      <img class="intro-corner intro-corner-top" src="assets/icons/orokin-corner.svg?v=3" alt="" aria-hidden="true">
+      <img class="intro-corner intro-corner-bottom" src="assets/icons/orokin-corner.svg?v=3" alt="" aria-hidden="true">
+      <div class="intro-head">
+        <img src="assets/icons/orokin-seal.svg?v=3" alt="" width="44" height="44">
+        <div><p data-i18n="intro.title">MFC / INTERFACE DE ENGENHARIA</p><span>SESSION 001 · PORTFOLIO SYSTEM</span></div>
+      </div>
+      <div class="intro-console" aria-live="polite">
+        <p><span class="console-prompt">›</span> <span data-i18n="intro.line1">Inicializando ambiente do portfólio...</span><b>OK</b></p>
+        <p><span class="console-prompt">›</span> <span data-i18n="intro.line2">Carregando perfil e projetos...</span><b>OK</b></p>
+        <p><span class="console-prompt">›</span> <span data-i18n="intro.line3">Preparando interface...</span><b class="console-ready">PRONTO</b></p>
+      </div>
+      <div class="intro-progress"><span></span></div>
+      <button class="intro-skip" type="button" id="intro-skip" data-i18n="intro.skip">PULAR ABERTURA <span>↗</span></button>
+    </div>
+  </div>
 
   <header class="topbar" id="topbar">
     <a class="brand" href="#home" aria-label="Matheus Cunha - início">
-      <img src="assets/icons/orokin-seal.svg" alt="" width="42" height="42">
+      <img src="assets/icons/orokin-seal.svg?v=3" alt="" width="42" height="42">
       <span class="brand-copy"><strong>MFC</strong><small>SOFTWARE ENGINEER</small></span>
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
@@ -55,22 +73,18 @@
         <blockquote data-i18n="hero.quote">“Transformando problemas complexos em soluções digitais bem estruturadas.”</blockquote>
         <p class="hero-description" data-i18n="hero.description"></p>
         <div class="hero-actions">
-          <button class="button button-primary" id="download-cv" type="button">
-            <span data-i18n="hero.download">DOWNLOAD CV</span><span aria-hidden="true">↓</span>
-          </button>
           <a class="button button-secondary" href="#projects"><span data-i18n="hero.projects">EXPLORE PROJECTS</span><span aria-hidden="true">↘</span></a>
         </div>
       </div>
+      <img class="hero-corner hero-corner-top" src="assets/icons/orokin-corner.svg?v=3" alt="" aria-hidden="true">
+      <img class="hero-corner hero-corner-bottom" src="assets/icons/orokin-corner.svg?v=3" alt="" aria-hidden="true">
       <div class="hero-architecture reveal" aria-label="Representação visual abstrata de uma arquitetura tecnológica">
         <div class="arch-orbit orbit-one"></div>
         <div class="arch-orbit orbit-two"></div>
         <div class="arch-column column-left"></div>
         <div class="arch-column column-right"></div>
         <div class="arch-frame"></div>
-        <div class="void-core">
-          <span class="core-ring"></span>
-          <span class="core-light"></span>
-        </div>
+        <img class="void-core-art" src="assets/icons/void-core.svg?v=3" alt="" aria-hidden="true">
         <div class="system-panel">
           <p>SYSTEM STATUS <strong>ONLINE</strong></p>
           <p>FIELD <strong>SOFTWARE ENGINEERING</strong></p>
@@ -83,6 +97,7 @@
       <div class="section-heading reveal">
         <p class="section-index">PROFILE / 002</p>
         <h2 id="about-title" data-i18n="about.title">Engineering solutions.<br>Building possibilities.</h2>
+        <img class="section-divider" src="assets/icons/orokin-divider.svg?v=3" alt="" aria-hidden="true" loading="lazy">
       </div>
       <div class="about-layout">
         <div class="about-body reveal">
@@ -97,6 +112,7 @@
       <div class="section-heading reveal">
         <p class="section-index">CAPABILITIES / 003</p>
         <h2 id="expertise-title" data-i18n="expertise.title">Technical expertise</h2>
+        <img class="section-divider" src="assets/icons/orokin-divider.svg?v=3" alt="" aria-hidden="true" loading="lazy">
       </div>
       <div class="expertise-grid" id="expertise-grid"></div>
     </section>
@@ -106,6 +122,7 @@
         <div>
           <p class="section-index">SELECTED WORK / 004</p>
           <h2 id="projects-title" data-i18n="projects.title">Selected projects</h2>
+          <img class="section-divider" src="assets/icons/orokin-divider.svg?v=3" alt="" aria-hidden="true" loading="lazy">
         </div>
         <div class="project-count"><span>04</span><small data-i18n="projects.featured">CASE STUDIES</small></div>
       </div>
@@ -116,6 +133,7 @@
       <div class="section-heading reveal">
         <p class="section-index">CAREER / 005</p>
         <h2 id="experience-title" data-i18n="experience.title">Professional experience</h2>
+        <img class="section-divider" src="assets/icons/orokin-divider.svg?v=3" alt="" aria-hidden="true" loading="lazy">
       </div>
       <div class="timeline" id="timeline"></div>
     </section>
@@ -126,6 +144,7 @@
           <div class="section-heading reveal">
             <p class="section-index">ACADEMIA / 006</p>
             <h2 id="education-title" data-i18n="education.title">Education</h2>
+            <img class="section-divider" src="assets/icons/orokin-divider.svg?v=3" alt="" aria-hidden="true" loading="lazy">
           </div>
           <div class="education-list" id="education-list"></div>
         </div>
@@ -133,6 +152,7 @@
           <div class="section-heading reveal">
             <p class="section-index">RECOGNITION / 007</p>
             <h2 data-i18n="certifications.title">Certifications & achievements</h2>
+            <img class="section-divider" src="assets/icons/orokin-divider.svg?v=3" alt="" aria-hidden="true" loading="lazy">
           </div>
           <div class="certifications-list" id="certifications-list"></div>
         </div>
@@ -147,7 +167,6 @@
         <div class="contact-links">
           <a href="https://www.linkedin.com/in/mf-cunha" target="_blank" rel="noreferrer">LINKEDIN <span>↗</span></a>
           <a href="https://github.com/xtirian" target="_blank" rel="noreferrer">GITHUB <span>↗</span></a>
-          <button type="button" id="contact-cv">DOWNLOAD CV <span>↓</span></button>
         </div>
       </div>
     </section>
@@ -163,12 +182,10 @@
     <div id="modal-content"></div>
   </dialog>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-  <script src="js/data.js?v=2"></script>
-  <script src="js/navigation.js?v=2"></script>
-  <script src="js/projects.js?v=2"></script>
-  <script src="js/animations.js?v=2"></script>
-  <script src="js/main.js?v=2"></script>
+  <script src="js/data.js?v=3"></script>
+  <script src="js/navigation.js?v=3"></script>
+  <script src="js/projects.js?v=3"></script>
+  <script src="js/animations.js?v=3"></script>
+  <script src="js/main.js?v=3"></script>
 </body>
 </html>
